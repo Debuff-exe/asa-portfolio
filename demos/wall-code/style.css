@@ -1,0 +1,8 @@
+html, body { margin: 0; padding: 0; background: #fff; height: 100%; overflow: hidden; }
+body { text-align: center; font-family: -apple-system, system-ui, sans-serif; }
+main { display: block; }
+/* scale the fixed 400 x 540 sketch to fill the frame, leaving room for the controls */
+canvas { display: block; margin: 0 auto; width: min(100vw, calc((100vh - 46px) * 400 / 540)) !important; height: auto !important; }
+input, button { font: 14px -apple-system, system-ui, sans-serif; margin: 8px 2px; padding: 5px 8px; border: 1px solid #bbb; border-radius: 6px; background: #fff; vertical-align: middle; }
+input { width: min(220px, 50vw) !important; }
+button { cursor: pointer; }
