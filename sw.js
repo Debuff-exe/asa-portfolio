@@ -1,6 +1,6 @@
 // Service worker: hashed assets (a/*) are immutable -> cache-first. The page -> network-first, cached fallback.
 // Videos are passed straight through (range requests).
-const V = '8384999fdd';
+const V = 'ca2024691a';
 const CACHE = 'map-' + V;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
